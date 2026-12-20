@@ -386,3 +386,7 @@ By combining semantic retrieval, keyword-based retrieval, structured LLM extract
 The evaluation achieved **80.77% exact-match accuracy across 26 evaluated records**, with perfect exact-match performance on the evaluated torque questions.
 
 The project also demonstrates how retrieval and validation can be integrated into a practical application for domain-specific information extraction.
+
+<img width="1280" height="832" alt="Screenshot 2026-12-20 at 11 44 06 AM" src="https://github.com/user-attachments/assets/b5fe34ec-944e-40e9-abe4-d0488aabbf5f" /><img width="1280" height="832" alt="Screenshot 2026-12-20 at 11 45 38 AM" src="https://github.com/user-attachments/assets/7a1f5b9b-3507-4992-8ed8-18423fcc6aa7" />
+<img width="1280" height="832" alt="Screenshot 2026-12-20 at 11 45 16 AM" src="https://github.com/user-attachments/assets/25c26c8b-c78e-4308-82fb-2346a4f5f3e1" />
+<img width="1280" height="832" alt="Screenshot 2026-12-20 at 11 45 03 AM" src="https://github.com/user-attachments/assets/a4748ec8-f697-4d53-a2bd-b78c48ec1605" />
