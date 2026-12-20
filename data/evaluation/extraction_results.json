@@ -1,0 +1,1644 @@
+{
+    "summary": {
+        "total_ground_truth_records": 27,
+        "total_evaluated": 26,
+        "skipped_unavailable": 1,
+        "skipped_unknown": 0,
+        "overall_exact_match_accuracy": 80.76923076923077,
+        "type_totals": {
+            "torque": 13,
+            "fluid_capacity": 5,
+            "part_number": 8
+        },
+        "metrics": {
+            "torque": {
+                "torque_value": 13,
+                "torque_unit": 13,
+                "equivalent_value": 13,
+                "equivalent_unit": 13,
+                "component": 13,
+                "vehicle": 13,
+                "source_page": 13,
+                "exact_match": 13
+            },
+            "fluid_capacity": {
+                "capacity_value": 5,
+                "capacity_unit": 5,
+                "component": 4,
+                "vehicle": 5,
+                "source_page": 5,
+                "fluid_name": 4,
+                "exact_match": 3
+            },
+            "part_number": {
+                "part_number": 7,
+                "component": 8,
+                "vehicle": 8,
+                "source_page": 5,
+                "exact_match": 5
+            }
+        },
+        "validation_status_counts": {
+            "accepted": 11,
+            "needs_review": 15,
+            "rejected": 0
+        }
+    },
+    "results": [
+        {
+            "id": 1,
+            "specification_type": "torque",
+            "question": "What is the torque for front brake caliper guide pin bolts?",
+            "expected": {
+                "id": 1,
+                "question": "What is the torque for front brake caliper guide pin bolts?",
+                "component": "Brake caliper guide pin bolts",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": "Front disc brake",
+                "torque_value": 37,
+                "torque_unit": "Nm",
+                "equivalent_value": 27,
+                "equivalent_unit": "lb-ft",
+                "source_page": 636,
+                "valid_source_pages": [
+                    636,
+                    642
+                ],
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    903,
+                    910
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "front brake caliper guide pin bolts",
+                "brake_type": "Front disc brake",
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 37.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 27.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 642
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 642 specifies that the lower brake caliper guide pin bolt for the front disc brake on the 2014 Ford F-150 should be tightened to 37 Nm (27 lb-ft). This matches exactly the extracted specification's torque value and units for the front brake caliper guide pin bolts.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 3,
+            "specification_type": "torque",
+            "question": "What is the torque for front brake caliper anchor plate bolts?",
+            "expected": {
+                "id": 3,
+                "question": "What is the torque for front brake caliper anchor plate bolts?",
+                "component": "Brake caliper anchor plate bolts",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": "Front disc brake",
+                "torque_value": 250,
+                "torque_unit": "Nm",
+                "equivalent_value": 184,
+                "equivalent_unit": "lb-ft",
+                "source_page": 640,
+                "valid_source_pages": [
+                    640,
+                    636
+                ],
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    907
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "front brake caliper anchor plate bolts",
+                "brake_type": "Front disc brake",
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 250.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 184.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 636
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 636 lists the torque specification for 'Brake caliper anchor plate bolts' as 250 Nm (184 lb-ft). The extracted specification matches this exactly in component, torque value, and units. Additional supporting evidence on pages 640 and 645 also confirms the torque value of 250 Nm (184 lb-ft) for the front brake caliper anchor plate bolts installation. Therefore, the extracted specification is factually correct and fully supported by the manual evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 4,
+            "specification_type": "torque",
+            "question": "What is the torque for the lower front brake caliper guide pin bolt?",
+            "expected": {
+                "id": 4,
+                "question": "What is the torque for the lower front brake caliper guide pin bolt?",
+                "component": "Lower brake caliper guide pin bolt",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": "Front disc brake",
+                "torque_value": 37,
+                "torque_unit": "Nm",
+                "equivalent_value": 27,
+                "equivalent_unit": "lb-ft",
+                "source_page": 642,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    910
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "lower front brake caliper guide pin bolt",
+                "brake_type": "Front disc brake",
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 37.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 27.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 642
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 642 specifies that the lower brake caliper guide pin bolt should be tightened to 37 Nm (27 lb-ft). This matches exactly the extracted specification for the lower front brake caliper guide pin bolt torque value and units.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 5,
+            "specification_type": "torque",
+            "question": "What is the torque for the front cam bolt nut?",
+            "expected": {
+                "id": 5,
+                "question": "What is the torque for the front cam bolt nut?",
+                "component": "Front cam bolt nut",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 350,
+                "torque_unit": "Nm",
+                "equivalent_value": 258,
+                "equivalent_unit": "lb-ft",
+                "source_page": 14,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    29
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "front cam bolt nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 350.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 258.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 14
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 14 explicitly states that the front cam bolt nut should be tightened to 350 Nm (258 lb-ft). This matches exactly the extracted specification's torque value and units for the front cam bolt nut.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 6,
+            "specification_type": "torque",
+            "question": "What is the torque for the rear cam bolt nut?",
+            "expected": {
+                "id": 6,
+                "question": "What is the torque for the rear cam bolt nut?",
+                "component": "Rear cam bolt nut",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 350,
+                "torque_unit": "Nm",
+                "equivalent_value": 258,
+                "equivalent_unit": "lb-ft",
+                "source_page": 14,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    29
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "rear cam bolt nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 350.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 258.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 14
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 14 explicitly states that the rear cam bolt nut should be tightened to 350 Nm (258 lb-ft). This matches exactly the extracted specification's torque value and units for the rear cam bolt nut on the 2014 Ford F-150.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 7,
+            "specification_type": "torque",
+            "question": "What is the torque for the stabilizer bar link lower nuts?",
+            "expected": {
+                "id": 7,
+                "question": "What is the torque for the stabilizer bar link lower nuts?",
+                "component": "Stabilizer bar link lower nuts",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 80,
+                "torque_unit": "Nm",
+                "equivalent_value": 59,
+                "equivalent_unit": "lb-ft",
+                "source_page": 15,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    30
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "stabilizer bar link lower nuts",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 80.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 59.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 15
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 15 explicitly states to install the 2 new stabilizer bar link lower nuts and tighten them to 80 Nm (59 lb-ft). This matches exactly the extracted specification for the stabilizer bar link lower nuts torque value and units.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 8,
+            "specification_type": "torque",
+            "question": "What is the torque for the tie-rod end jam nut?",
+            "expected": {
+                "id": 8,
+                "question": "What is the torque for the tie-rod end jam nut?",
+                "component": "Tie-rod end jam nut",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 103,
+                "torque_unit": "Nm",
+                "equivalent_value": 76,
+                "equivalent_unit": "lb-ft",
+                "source_page": 22,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    37
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "tie-rod end jam nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 103.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 76.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 22
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on source page 22 explicitly states: 'Tighten the tie-rod end jam nut(s) to 103 Nm (76 lb-ft).' This matches exactly the extracted specification's torque value of 103 Nm and equivalent 76 lb-ft for the tie-rod end jam nut on the 2014 Ford F-150. Therefore, the component, torque value, and units all match the evidence provided.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 9,
+            "specification_type": "torque",
+            "question": "What is the torque for the spring shackle-to-frame nut?",
+            "expected": {
+                "id": 9,
+                "question": "What is the torque for the spring shackle-to-frame nut?",
+                "component": "Spring shackle-to-frame nut",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 185,
+                "torque_unit": "Nm",
+                "equivalent_value": 136,
+                "equivalent_unit": "lb-ft",
+                "source_page": 138,
+                "valid_source_pages": [
+                    138,
+                    128
+                ],
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    165
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "spring shackle-to-frame nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 185.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 136.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 128
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 128 lists the torque for the spring shackle-to-frame nut as 185 Nm (136 lb-ft). This matches exactly the extracted specification which states 185 Nm and 136 lb-ft for the spring shackle-to-frame nut. Additional confirmation is found on page 138 where the installation instructions specify tightening the spring shackle-to-frame nut to 185 Nm (136 lb-ft). Therefore, the extracted specification is fully supported by the manual evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 10,
+            "specification_type": "torque",
+            "question": "What is the torque for the spring-to-frame nut?",
+            "expected": {
+                "id": 10,
+                "question": "What is the torque for the spring-to-frame nut?",
+                "component": "Spring-to-frame nut",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 350,
+                "torque_unit": "Nm",
+                "equivalent_value": 258,
+                "equivalent_unit": "lb-ft",
+                "source_page": 138,
+                "valid_source_pages": [
+                    138,
+                    128
+                ],
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    165
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "spring-to-frame nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 350.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 258.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 128
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Conflicting torque specifications were found."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 128 lists the torque for the spring-to-frame nut as 350 Nm (258 lb-ft). The extracted specification matches this exactly in component, torque value, and units, confirming it is factually correct.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 11,
+            "specification_type": "torque",
+            "question": "What is the torque for the spring-to-shackle nut?",
+            "expected": {
+                "id": 11,
+                "question": "What is the torque for the spring-to-shackle nut?",
+                "component": "Spring-to-shackle nut",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 185,
+                "torque_unit": "Nm",
+                "equivalent_value": 136,
+                "equivalent_unit": "lb-ft",
+                "source_page": 138,
+                "valid_source_pages": [
+                    138,
+                    128
+                ],
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    165
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "spring-to-shackle nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 185.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 136.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 128
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 128 explicitly lists the torque specification for the 'spring-to-shackle nut' as 185 Nm (136 lb-ft), which exactly matches the extracted specification's torque value and units. The component name matches the query, and the numerical values are consistent with the evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 12,
+            "specification_type": "torque",
+            "question": "What is the torque for the shock absorber lower nut?",
+            "expected": {
+                "id": 12,
+                "question": "What is the torque for the shock absorber lower nut?",
+                "component": "Shock absorber lower nut",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 90,
+                "torque_unit": "Nm",
+                "equivalent_value": 66,
+                "equivalent_unit": "lb-ft",
+                "source_page": 138,
+                "valid_source_pages": [
+                    138,
+                    24
+                ],
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    166,
+                    159
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "shock absorber lower nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 90.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 66.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 24
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Conflicting torque specifications were found."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence from multiple pages (24, 134, 128, and 59) consistently states that the torque for the shock absorber lower nut on the 2014 Ford F-150 is 90 Nm (66 lb-ft). The extracted specification matches this torque value and unit exactly, and the component specified is the shock absorber lower nut as requested.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 13,
+            "specification_type": "torque",
+            "question": "What is the torque for the differential bearing cap bolts on the 8.8-inch ring gear axle?",
+            "expected": {
+                "id": 13,
+                "question": "What is the torque for the differential bearing cap bolts on the 8.8-inch ring gear axle?",
+                "component": "Differential bearing cap bolts",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 112,
+                "torque_unit": "Nm",
+                "equivalent_value": 83,
+                "equivalent_unit": "lb-ft",
+                "source_page": 316,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    486,
+                    512,
+                    415,
+                    424,
+                    429,
+                    470
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "differential bearing cap bolts",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 112.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 83.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 316
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 316 explicitly states to tighten the 4 differential bearing cap bolts to 112 Nm (83 lb-ft). This matches exactly the extracted specification for the differential bearing cap bolts torque value and units.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 14,
+            "specification_type": "torque",
+            "question": "What is the torque for the differential bearing cap bolts on the 9.75-inch ring gear axle?",
+            "expected": {
+                "id": 14,
+                "question": "What is the torque for the differential bearing cap bolts on the 9.75-inch ring gear axle?",
+                "component": "Differential bearing cap bolts",
+                "vehicle": "2014 Ford F-150",
+                "brake_type": null,
+                "torque_value": 105,
+                "torque_unit": "Nm",
+                "equivalent_value": 77,
+                "equivalent_unit": "lb-ft",
+                "source_page": 398,
+                "valid_source_pages": [
+                    398,
+                    447
+                ],
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    591,
+                    611,
+                    648,
+                    528,
+                    533
+                ]
+            },
+            "predicted": {
+                "specification_type": "torque",
+                "component": "differential bearing cap bolts",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": 105.0,
+                "torque_unit": "Nm",
+                "equivalent_value": 77.0,
+                "equivalent_unit": "lb-ft",
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": null,
+                "source_page": 447
+            },
+            "field_checks": {
+                "torque_value": true,
+                "torque_unit": true,
+                "equivalent_value": true,
+                "equivalent_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "accepted",
+            "rule_based_validation": {
+                "is_valid": true,
+                "message": "Torque, equivalent value, component and available vehicle evidence match."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 447 explicitly states that the differential bearing cap bolts should be tightened to 105 Nm (77 lb-ft). This matches exactly the extracted specification for the differential bearing cap bolts torque value and units.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 15,
+            "specification_type": "fluid_capacity",
+            "question": "What is the rear axle lubricant capacity for the Ford 8.8-inch ring gear axle?",
+            "expected": {
+                "id": 15,
+                "question": "What is the rear axle lubricant capacity for the Ford 8.8-inch ring gear axle?",
+                "component": "Rear axle",
+                "vehicle": "2014 Ford F-150",
+                "fluid_type": "Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "configuration": "Ford 8.8-inch ring gear",
+                "capacity_value": 2.84,
+                "capacity_unit": "L",
+                "source_page": 258,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    413
+                ],
+                "torque_value": null,
+                "torque_unit": null
+            },
+            "predicted": {
+                "specification_type": "fluid_capacity",
+                "component": "rear axle lubricant",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": "Motorcraft\u00ae SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "capacity_value": 2.84,
+                "capacity_unit": "L",
+                "capacity_equivalent_value": 6.0,
+                "capacity_equivalent_unit": "pt",
+                "part_number": null,
+                "source_page": 258
+            },
+            "field_checks": {
+                "fluid_name": false,
+                "capacity_value": true,
+                "capacity_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": false
+            },
+            "exact_match": false,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "No matching fluid capacity was found."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 258 specifies the rear axle lubricant fill capacity for the Ford 8.8-inch ring gear axle as 2.84 liters (6.0 pints) to the bottom of the filler hole. The extracted specification matches this exactly in component (rear axle lubricant), fluid name (Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant), capacity value (2.84 L), and equivalent capacity (6.0 pt). Therefore, the extracted specification is factually correct and supported by the evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 16,
+            "specification_type": "fluid_capacity",
+            "question": "How much axle lubricant is required when filling a Traction-Lok axle?",
+            "expected": {
+                "id": 16,
+                "question": "How much axle lubricant is required when filling a Traction-Lok axle?",
+                "component": "Rear axle",
+                "vehicle": "2014 Ford F-150",
+                "fluid_type": "Axle lubricant",
+                "configuration": "Traction-Lok axle",
+                "capacity_value": 2.8,
+                "capacity_unit": "L",
+                "source_page": 308,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    477
+                ],
+                "torque_value": null,
+                "torque_unit": null
+            },
+            "predicted": {
+                "specification_type": "fluid_capacity",
+                "component": "Traction-Lok axle",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": "axle lubricant",
+                "capacity_value": 2.8,
+                "capacity_unit": "L",
+                "capacity_equivalent_value": 6.0,
+                "capacity_equivalent_unit": "pt",
+                "part_number": null,
+                "source_page": 308
+            },
+            "field_checks": {
+                "fluid_name": true,
+                "capacity_value": true,
+                "capacity_unit": true,
+                "component": false,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": false
+            },
+            "exact_match": false,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "No matching fluid capacity was found."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 308 states that when filling a Traction-Lok axle, after adding 118 ml of friction modifier, the axle should be filled with 2.8 L (6.0 pt) of axle lubricant. This matches the extracted specification exactly in terms of component (Traction-Lok axle), fluid name (axle lubricant), capacity value (2.8 L), and equivalent capacity (6.0 pt).",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 17,
+            "specification_type": "fluid_capacity",
+            "question": "What is the rear axle lubricant capacity for the 9.75-inch ring gear axle with ELD?",
+            "expected": {
+                "id": 17,
+                "question": "What is the rear axle lubricant capacity for the 9.75-inch ring gear axle with ELD?",
+                "component": "Rear axle",
+                "vehicle": "2014 Ford F-150",
+                "fluid_type": "Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "configuration": "Ford 9.75-inch ring gear, ELD",
+                "capacity_value": 2.84,
+                "capacity_unit": "L",
+                "source_page": 340,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    514
+                ],
+                "torque_value": null,
+                "torque_unit": null
+            },
+            "predicted": {
+                "specification_type": "fluid_capacity",
+                "component": "rear axle lubricant",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": "Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "capacity_value": 2.84,
+                "capacity_unit": "L",
+                "capacity_equivalent_value": 6.0,
+                "capacity_equivalent_unit": "pt",
+                "part_number": null,
+                "source_page": 340
+            },
+            "field_checks": {
+                "fluid_name": true,
+                "capacity_value": true,
+                "capacity_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "No matching fluid capacity was found."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 340 specifies the rear axle lubricant capacity for the 9.75-inch ring gear axle with Electronic Locking Differential (ELD) as 2.84 liters (6.0 pints) of Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant. The extracted specification matches this information exactly in component, fluid type, capacity value, and units.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 18,
+            "specification_type": "fluid_capacity",
+            "question": "What is the rear axle lubricant capacity for the 9.75-inch ring gear axle without Traction-Lok?",
+            "expected": {
+                "id": 18,
+                "question": "What is the rear axle lubricant capacity for the 9.75-inch ring gear axle without Traction-Lok?",
+                "component": "Rear axle",
+                "vehicle": "2014 Ford F-150",
+                "fluid_type": "Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "configuration": "Ford 9.75-inch ring gear, non-Traction-Lok",
+                "capacity_value": 2.6,
+                "capacity_unit": "L",
+                "source_page": 340,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    514
+                ],
+                "torque_value": null,
+                "torque_unit": null
+            },
+            "predicted": {
+                "specification_type": "fluid_capacity",
+                "component": "rear axle lubricant",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": "Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "capacity_value": 2.6,
+                "capacity_unit": "L",
+                "capacity_equivalent_value": 5.5,
+                "capacity_equivalent_unit": "pt",
+                "part_number": null,
+                "source_page": 340
+            },
+            "field_checks": {
+                "fluid_name": true,
+                "capacity_value": true,
+                "capacity_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "No matching fluid capacity was found."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 340 specifies that the rear axle lubricant capacity for the 9.75-inch ring gear axle without Traction-Lok (Non Traction-Lok equipped) is 2.60 liters (5.5 pints). The extracted specification matches this exactly in both value and units, and the component (rear axle lubricant) and fluid name (Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant) also match the manual evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 19,
+            "specification_type": "fluid_capacity",
+            "question": "What is the rear axle lubricant capacity for the 9.75-inch ring gear axle with Traction-Lok?",
+            "expected": {
+                "id": 19,
+                "question": "What is the rear axle lubricant capacity for the 9.75-inch ring gear axle with Traction-Lok?",
+                "component": "Rear axle",
+                "vehicle": "2014 Ford F-150",
+                "fluid_type": "Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "configuration": "Ford 9.75-inch ring gear, Traction-Lok",
+                "capacity_value": 2.48,
+                "capacity_unit": "L",
+                "source_page": 340,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    514
+                ],
+                "torque_value": null,
+                "torque_unit": null
+            },
+            "predicted": {
+                "specification_type": "fluid_capacity",
+                "component": "rear axle lubricant",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": "Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant",
+                "capacity_value": 2.48,
+                "capacity_unit": "L",
+                "capacity_equivalent_value": 5.25,
+                "capacity_equivalent_unit": "pt",
+                "part_number": null,
+                "source_page": 340
+            },
+            "field_checks": {
+                "fluid_name": true,
+                "capacity_value": true,
+                "capacity_unit": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "No matching fluid capacity was found."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The manual evidence on page 340 specifies the rear axle lubricant capacity for the 9.75-inch ring gear axle with Traction-Lok as 2.48 liters (5.25 pints) of Motorcraft SAE 75W-140 Synthetic Rear Axle Lubricant. This matches exactly the extracted specification's capacity value and units, and the component (rear axle lubricant) and fluid name also match the query and evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 20,
+            "specification_type": "part_number",
+            "question": "What is the part number for the shock absorber lower bolt?",
+            "expected": {
+                "id": 20,
+                "query": "What is the part number for the shock absorber lower bolt?",
+                "component": "Shock absorber lower bolt",
+                "part_number": "W506545",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 132,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    156
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "shock absorber lower bolt",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "W506545",
+                "source_page": 133
+            },
+            "field_checks": {
+                "part_number": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": false,
+                "exact_match": false
+            },
+            "exact_match": false,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The extracted part number W506545 for the shock absorber lower bolt is directly supported by multiple manual evidence pages (132, 133, 330, 437) which consistently list W506545 as the part number for the shock absorber lower bolt. The component matches exactly, and since this is a part number specification, numerical torque value and units are not applicable. The evidence is sufficient and consistent.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 21,
+            "specification_type": "part_number",
+            "question": "What is the part number for the shock absorber lower nut?",
+            "expected": {
+                "id": 21,
+                "query": "What is the part number for the shock absorber lower nut?",
+                "component": "Shock absorber lower nut",
+                "part_number": "W520214",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 132,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    156
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "shock absorber lower nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "W520214",
+                "source_page": 133
+            },
+            "field_checks": {
+                "part_number": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": false,
+                "exact_match": false
+            },
+            "exact_match": false,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The extracted part number W520214 for the shock absorber lower nut is directly supported by multiple manual evidence pages (133, 132, 330, 437) which consistently list W520214 as the part number for the shock absorber lower nut. The component matches exactly, and the part number is consistent across sources. There is no torque value or unit to verify, so those are not applicable.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 22,
+            "specification_type": "part_number",
+            "question": "What is the part number for the shock absorber?",
+            "expected": {
+                "id": 22,
+                "query": "What is the part number for the shock absorber?",
+                "component": "Shock absorber",
+                "part_number": "18125",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 132,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    156
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "shock absorber",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "18125",
+                "source_page": 132
+            },
+            "field_checks": {
+                "part_number": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The extracted part number '18125' for the shock absorber matches exactly the part number listed for the shock absorber on source page 132 in the manual evidence. The component specified is 'shock absorber', which matches the query. There is no torque value or unit involved in this specification, so those are not applicable. The evidence clearly supports the extracted specification.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 23,
+            "specification_type": "part_number",
+            "question": "What is the part number for the spring-to-frame bolt?",
+            "expected": {
+                "id": 23,
+                "query": "What is the part number for the spring-to-frame bolt?",
+                "component": "Spring-to-frame bolt",
+                "part_number": "W709627",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 135,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    160
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "spring-to-frame bolt",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "W709627",
+                "source_page": 135
+            },
+            "field_checks": {
+                "part_number": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The extracted part number 'W709627' for the 'spring-to-frame bolt' exactly matches the part number listed in the manual evidence on page 135 under the 'Spring' section, item 1. The component name matches the query, and the part number is explicitly stated in the evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 24,
+            "specification_type": "part_number",
+            "question": "What is the part number for the spring-to-frame nut?",
+            "expected": {
+                "id": 24,
+                "query": "What is the part number for the spring-to-frame nut?",
+                "component": "Spring-to-frame nut",
+                "part_number": "W714297",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 135,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    160
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "spring-to-frame nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "W714297",
+                "source_page": 135
+            },
+            "field_checks": {
+                "part_number": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": false,
+                "unit_match": false,
+                "reason": "The extracted specification requests the part number for the spring-to-frame nut. The manual evidence on page 135 lists the spring-to-frame nut with part number W714297, which matches the extracted part number exactly. There is no torque value or unit involved in this specification, so those fields are correctly null and not applicable. Therefore, the component matches, and the part number is supported by the evidence. Torque value and unit are not relevant here, so value_match and unit_match are false by definition but not applicable to this query.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 25,
+            "specification_type": "part_number",
+            "question": "What is the part number for the spring shackle-to-frame nut?",
+            "expected": {
+                "id": 25,
+                "query": "What is the part number for the spring shackle-to-frame nut?",
+                "component": "Spring shackle-to-frame nut",
+                "part_number": "W705518",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 135,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    160
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "spring shackle-to-frame nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "W705518",
+                "source_page": 135
+            },
+            "field_checks": {
+                "part_number": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The extracted part number W705518 for the spring shackle-to-frame nut matches the part number listed on source page 135 under the description 'Spring shackle-to-frame nut'. The component matches exactly, and the part number is explicitly stated in the manual evidence.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 26,
+            "specification_type": "part_number",
+            "question": "What is the part number for the spring shackle-to-frame bolt?",
+            "expected": {
+                "id": 26,
+                "query": "What is the part number for the spring shackle-to-frame bolt?",
+                "component": "Spring shackle-to-frame bolt",
+                "part_number": "W715654",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 135,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    160
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "spring shackle-to-frame bolt",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "W715654",
+                "source_page": 135
+            },
+            "field_checks": {
+                "part_number": true,
+                "component": true,
+                "vehicle": true,
+                "source_page": true,
+                "exact_match": true
+            },
+            "exact_match": true,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The extracted part number W715654 corresponds exactly to the 'spring shackle-to-frame bolt' as listed in the manual evidence on page 135. The component matches the query, and the part number is explicitly stated in the evidence. There is no torque value or unit to verify for this part number specification, so those are correctly null.",
+                "confidence": 1.0
+            }
+        },
+        {
+            "id": 27,
+            "specification_type": "part_number",
+            "question": "What is the part number for the U-bolt nut?",
+            "expected": {
+                "id": 27,
+                "query": "What is the part number for the U-bolt nut?",
+                "component": "U-bolt nut",
+                "part_number": "W520215",
+                "vehicle": "2014 Ford F-150",
+                "source_page": 135,
+                "answer_available": true,
+                "relevant_chunk_ids": [
+                    160
+                ]
+            },
+            "predicted": {
+                "specification_type": "part_number",
+                "component": "U-bolt nut",
+                "brake_type": null,
+                "vehicle": "2014 Ford F-150",
+                "torque_value": null,
+                "torque_unit": null,
+                "equivalent_value": null,
+                "equivalent_unit": null,
+                "fluid_name": null,
+                "capacity_value": null,
+                "capacity_unit": null,
+                "capacity_equivalent_value": null,
+                "capacity_equivalent_unit": null,
+                "part_number": "W705518",
+                "source_page": 437
+            },
+            "field_checks": {
+                "part_number": false,
+                "component": true,
+                "vehicle": true,
+                "source_page": false,
+                "exact_match": false
+            },
+            "exact_match": false,
+            "validation_status": "needs_review",
+            "rule_based_validation": {
+                "is_valid": false,
+                "message": "Part number was not found in a table row belonging to the requested component."
+            },
+            "llm_judge_validation": {
+                "is_factually_correct": true,
+                "component_match": true,
+                "value_match": true,
+                "unit_match": true,
+                "reason": "The extracted part number W705518 for the U-bolt nut is directly supported by multiple manual evidence pages (pages 437 and 330) which list W705518 as the part number for U-bolt nuts (8 required). The component matches exactly, and the part number is consistent across sources. There is no torque value or unit involved, so those are not applicable.",
+                "confidence": 1.0
+            }
+        }
+    ]
+}

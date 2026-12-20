@@ -1,0 +1,30 @@
+
+# PDF processing
+pymupdf
+
+# Data processing
+pandas
+numpy
+
+# Environment configuration
+python-dotenv
+
+# LangChain and LLM integration
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-openai
+
+# Vector database and retrieval
+faiss-cpu
+rank-bm25
+
+# Structured output
+pydantic
+
+# User interface
+streamlit
+
+# Testing
+pytest

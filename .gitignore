@@ -1,0 +1,29 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep the example configuration file
+!.env.example
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Agent/editor configuration
+.agents/
+.claude/
+
+# Original workshop manual
+data/raw/*.pdf
+
+# Intermediate processing files
+data/processed/extracted_text.json
+data/processed/chunks.json
+data/processed/embedded_chunks.json
